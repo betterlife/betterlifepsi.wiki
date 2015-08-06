@@ -23,3 +23,9 @@ Just change the .git/config file and the follow URL parts:
 * How to resolve 400 bad request error caused by request parameter not exist in post form?
 
 Use __request.form.get('gender')__ rather than __request.form['gender']__ to get value of the field on server side.
+
+* How to test whether a variable is defined in jinja2 template?
+
+```
+{% if variable is defined %}
+```
