@@ -1,3 +1,8 @@
+* How to get count of list in jinja2 tempalte?
+```
+{% if alist |length ==0 %}  or  {% if alist |count ==0 %}
+```
+
 * How to format date in jinja2 template?
 
 ```
