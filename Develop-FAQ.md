@@ -1,3 +1,10 @@
+* How to get one object by primary key using flask-sqlalchemy?
+
+Click here for [Official document](https://pythonhosted.org/Flask-SQLAlchemy/queries.html)
+```
+User.query.get(1)
+```
+
 * How to get count of list in jinja2 tempalte?
 ```
 {% if alist |length ==0 %}  or  {% if alist |count ==0 %}
