@@ -1,3 +1,13 @@
+* How to resolve the issue all non-ascii characters being truncate by flask secure_filename method?
+
+```
+# Use uuid.uuidxxx to generate a unique filename first, and then,
+# when save the file, pass in name 
+name, ext = os.path.splitext(image_file.filename)
+safe_name = str(uuid.uuid4()) + ext
+filename = service.save(image_file, name=safe_name)
+```
+
 * How to get one object by primary key using flask-sqlalchemy?
 
 Click here for [Official document](https://pythonhosted.org/Flask-SQLAlchemy/queries.html)
