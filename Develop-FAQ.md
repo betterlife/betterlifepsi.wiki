@@ -1,3 +1,7 @@
+* How to generate unique uuid?
+```
+uuid.uuidxxx(xxx could be 1 to 5 depends on the algorithm)
+```
 * How to define variable in jinja2 template?
 ```
 {% set testing = 'it worked' %} <!-- Define variable -->
