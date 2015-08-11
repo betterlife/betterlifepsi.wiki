@@ -1,3 +1,10 @@
+* How to define variable in jinja2 template?
+```
+{% set testing = 'it worked' %} <!-- Define variable -->
+{% set another = testing %} <!-- Define variable -->
+{{ another }} <!-- Output variable -->
+```
+
 * How to resolve the issue all non-ascii characters being truncate by flask secure_filename method?
 
 ```
