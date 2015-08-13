@@ -1,3 +1,7 @@
+* How to show all PostgreSQL table column in PSQL?
+```
+select * from table_name where false;
+```
 * How to generate unique uuid?
 ```
 uuid.uuidxxx(xxx could be 1 to 5 depends on the algorithm)
