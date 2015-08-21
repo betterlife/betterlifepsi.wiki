@@ -1,3 +1,7 @@
+* URL for PostgreSQL if there's no password?
+```
+postgres://db_username@db_host/db_name
+```
 * How to show all PostgreSQL table column in PSQL?
 ```
 select * from table_name where false;
