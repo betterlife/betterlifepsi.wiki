@@ -1,3 +1,7 @@
+* Format decimal in javascript
+```
+parseFloat(Math.round(num * 100) / 100).toFixed(2);
+```
 * Rename git branch locally and remotely?
 ```
 git branch -m old_branch new_branch         # Rename branch locally    
