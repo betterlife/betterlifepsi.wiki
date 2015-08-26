@@ -1,25 +1,38 @@
+* How to disable access log in flask development?
+```
+import logging
+# Disable werkzeug log
+log = logging.getLogger('werkzeug')
+log.setLevel(logging.ERROR)
+```
+
 * Format decimal in javascript
 ```
 parseFloat(Math.round(num * 100) / 100).toFixed(2);
 ```
+
 * Rename git branch locally and remotely?
 ```
 git branch -m old_branch new_branch         # Rename branch locally    
 git push origin :old_branch                 # Delete the old branch    
 git push --set-upstream origin new_branch   # Push the new branch, set local branch to track the new remote
 ```
+
 * URL for PostgreSQL if there's no password?
 ```
 postgres://db_username@db_host/db_name
 ```
+
 * How to show all PostgreSQL table column in PSQL?
 ```
 select * from table_name where false;
 ```
+
 * How to generate unique uuid?
 ```
 uuid.uuidxxx(xxx could be 1 to 5 depends on the algorithm)
 ```
+
 * How to define variable in jinja2 template?
 ```
 {% set testing = 'it worked' %} <!-- Define variable -->
@@ -28,7 +41,6 @@ uuid.uuidxxx(xxx could be 1 to 5 depends on the algorithm)
 ```
 
 * How to resolve the issue all non-ascii characters being truncate by flask secure_filename method?
-
 ```
 # Use uuid.uuidxxx to generate a unique filename first, and then,
 # when save the file, pass in name 
@@ -38,7 +50,6 @@ filename = service.save(image_file, name=safe_name)
 ```
 
 * How to get one object by primary key using flask-sqlalchemy?
-
 Click here for [Official document](https://pythonhosted.org/Flask-SQLAlchemy/queries.html)
 ```
 User.query.get(1)
@@ -50,21 +61,18 @@ User.query.get(1)
 ```
 
 * How to format date in jinja2 template?
-
 ```
 # Format to string like 2014-03-14
 {{ user.birthday.strftime('%Y-%m-%d')
 ```
 
 * How to avoid output None for None object in jinja2 template?
-
 ```
 {{ user.mobile_phone or ''}}
 ```
 
 * How to switch heroku app locally?
 Just change the .git/config file and the follow URL parts:
-
 ```
 [remote "heroku"]
     url = https://git.heroku.com/betterlife-flask-dev.git
@@ -72,11 +80,9 @@ Just change the .git/config file and the follow URL parts:
 ```
 
 * How to resolve 400 bad request error caused by request parameter not exist in post form?
-
 Use __request.form.get('gender')__ rather than __request.form['gender']__ to get value of the field on server side.
 
 * How to test whether a variable is defined in jinja2 template?
-
 ```
 {% if variable is defined %}
 ```
