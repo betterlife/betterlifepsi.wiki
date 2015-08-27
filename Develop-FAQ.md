@@ -1,3 +1,7 @@
+* How to construct or filter in SQLAchemely?
+```
+or_(PhotoCollection.price >= min_price, PhotoCollection.price.is_(None))
+```
 * How to disable access log in flask development?
 ```
 import logging
