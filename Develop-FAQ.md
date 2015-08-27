@@ -1,3 +1,12 @@
+* How to get multi select list from web page in flask?
+```
+multiselect = request.form.getlist('mymultiselect')
+```
+or if a form is defined, just use follow syntax and a list will be returned.
+```
+data = <defined_form>.mymultiselect.data
+```
+
 * How to construct or filter in SQLAchemely?
 ```
 or_(PhotoCollection.price >= min_price, PhotoCollection.price.is_(None))
