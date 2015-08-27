@@ -1,3 +1,8 @@
+* Reset POSTGRESQL in Heroku
+```
+heroku pg:reset DATABASE --app $APP_NAME
+```
+
 * How to get multi select list from web page in flask?
 ```
 multiselect = request.form.getlist('mymultiselect')
