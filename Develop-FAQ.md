@@ -1,3 +1,12 @@
+* How to set a block element xx% width and align it center?
+```
+.class_name {
+  position: absolute;
+  width: xx%;
+  left: (100-xx)/2%;
+  text-align:center
+}
+```
 * Reset POSTGRESQL in Heroku
 ```
 heroku pg:reset DATABASE --app $APP_NAME
