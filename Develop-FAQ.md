@@ -1,9 +1,10 @@
 * How to keep a layer in the screen?
+```
 .class_name {
   position: fixed;
   top: 50px;
  }
-
+```
 * How to set a block element xx% width and align it center?
 ```
 .class_name {
