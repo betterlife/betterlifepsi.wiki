@@ -5,6 +5,8 @@ PhotoCollection.query.filter(PhotoCollection.photos.any()).all()
 ```
 
 * How to write a custom filter for jinja2 in flask?
+
+[This is a good introduction](http://www.brahici.org/article/2012/05/10/create-jinja2-template-filters-flask/)
 ```
 #The actual logic
 def _jinja2_filter_substring(string, direction="left", length='100'):
