@@ -1,3 +1,9 @@
+* How to filter there's any record exists in the many side of one to many relation in SQLAlchemy?
+```
+# Key point is PhotoCollection.photos.any()
+PhotoCollection.query.filter(PhotoCollection.photos.any()).all()
+```
+
 * How to write a custom filter for jinja2 in flask?
 ```
 #The actual logic
@@ -20,6 +26,7 @@ app.jinja_env.filters['substring'] = _jinja2_filter_substring
 {{ c.introduce|substring("left", 90) }}
 {{ c.introduce|substring("right", 90) }}
 ```
+
 * How to keep a layer in the screen?
 ```
 .class_name {
