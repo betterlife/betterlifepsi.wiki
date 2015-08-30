@@ -1,3 +1,26 @@
+* How to write a custom filter for jinja2 in flask?
+  * The actual logic
+```
+def _jinja2_filter_substring(string, direction="left", length='100'):
+    if string is None:
+        return ''
+    if direction == "left":
+        if length >= len(string):
+            return string
+        return string[0:length]
+    elif direction == "right":
+        if length >= len(string):
+            return ''
+        return string[length:len(string)]
+```
+  * Register it to flask
+```
+app.jinja_env.filters['substring'] = _jinja2_filter_substring
+```
+  * Use it in jinja2 template(c.introduce will be the first parameter of the actual logic method)
+```
+{{ c.introduce|substring("left", 90) }}<span>{{ c.introduce|substring("right", 90) }}</span>
+```
 * How to keep a layer in the screen?
 ```
 .class_name {
