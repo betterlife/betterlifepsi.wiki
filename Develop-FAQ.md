@@ -19,7 +19,8 @@ app.jinja_env.filters['substring'] = _jinja2_filter_substring
 ```
   * Use it in jinja2 template(c.introduce will be the first parameter of the actual logic method)
 ```
-{{ c.introduce|substring("left", 90) }}<span>{{ c.introduce|substring("right", 90) }}</span>
+{{ c.introduce|substring("left", 90) }}
+{{ c.introduce|substring("right", 90) }}
 ```
 * How to keep a layer in the screen?
 ```
