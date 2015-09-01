@@ -1,3 +1,11 @@
+* How to get last day of one month in Python?
+```
+# monthrange(year, month)
+# Returns weekday of first day of the month and number of days in month, for the specified year and month.
+# calendar.monthrange(2008,2)
+# --> (4, 29)
+calendar.monthrange(year, month)[1]
+```
 * How to filter there's any record exists in the many side of one to many relation in SQLAlchemy?
 ```
 # Key point is PhotoCollection.photos.any()
