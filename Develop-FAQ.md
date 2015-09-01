@@ -1,3 +1,13 @@
+* CSS selector selecting elements NOT having a certain class?
+```
+:not(.printable) {
+    /* Styles */
+}
+div:not(.class) {
+  color: red;
+}
+```
+
 * How to get last day of one month in Python?
 ```
 # monthrange(year, month)
