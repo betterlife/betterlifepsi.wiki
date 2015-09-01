@@ -1,7 +1,8 @@
 * How to get last day of one month in Python?
 ```
 # monthrange(year, month)
-# Returns weekday of first day of the month and number of days in month, for the specified year and month.
+# Returns weekday of first day of the month and number of days in month, 
+# for the specified year and month.
 # calendar.monthrange(2008,2)
 # --> (4, 29)
 calendar.monthrange(year, month)[1]
