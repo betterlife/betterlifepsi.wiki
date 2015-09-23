@@ -1,3 +1,13 @@
+* Optional flask URL parameter
+By the follow definition, we can make both obj_type and status_code optional url parameter.
+```
+@app.route("/orders/")
+@app.route("/orders/<obj_type>/")
+@app.route("/orders/<obj_type>/<status_code>")
+@login_required
+def orders(obj_type="request", status_code='draft'):
+```
+
 * CSS selector selecting elements NOT having a certain class?
 ```
 :not(.printable) {
