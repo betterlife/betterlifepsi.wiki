@@ -1,3 +1,11 @@
+* How to query multiple tables in SQLAlchemy ORM
+```
+# Join Order table with Request table via attribute request
+# Join Order table with EnumValues table via attribute status
+order_query = AppInfo.get_db().session.query(Order) \
+    .outerjoin(Request, Order.request).outerjoin(EnumValues, Order.status)
+```
+
 * Optional flask URL parameter
 By the follow definition, we can make both obj_type and status_code optional url parameter.
 ```
