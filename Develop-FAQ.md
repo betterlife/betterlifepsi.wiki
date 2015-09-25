@@ -1,3 +1,13 @@
+* How to get current request url in jinja2 template?
+```
+<!-- Use request.path 
+E.g. if the current URL is http://www.domain.com/example/1/2
+{{ request.path }} works and prints /example/1/2
+Decide whether you are in a specific page
+-->
+{% if request.path == url_for('xxx', param1='xxx') %}
+```
+
 * How to query multiple tables in SQLAlchemy ORM
 ```
 # Join Order table with Request table via attribute request
