@@ -1,3 +1,9 @@
+* How to call filters chain in jinja2 template?
+```
+# Just chain them by | as below
+{{ m.content|substring('left',80)|safe or '' }}
+```
+
 * How to get current request url in jinja2 template?
 ```
 <!-- Use request.path 
