@@ -1,3 +1,15 @@
+* How to add a required column to DB schema using alembic?
+```
+# Add the column and set nullable to True
+op.alter_column('photo_collection', 'price',
+                existing_type=sa.NUMERIC(precision=8, scale=2),
+                nullable=True)
+# Update the field to a dummy value(or something calculated by other columns)
+op.execute('UPDATE "photo_collection" SET "price" = 0')
+# Set the column nullable to False
+op.alter_column('photo_collection', 'price', nullable=False)
+```
+
 * How to call filters chain in jinja2 template?
 ```
 # Just chain them by | as below
