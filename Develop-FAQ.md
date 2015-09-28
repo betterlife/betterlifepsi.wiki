@@ -1,4 +1,4 @@
-* How to add a required column to DB schema using alembic?
+* How to add a not nullable column to DB schema using alembic?
 ```
 # Add the column and set nullable to True
 op.alter_column('photo_collection', 'price',
