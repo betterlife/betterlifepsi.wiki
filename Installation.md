@@ -35,4 +35,4 @@ python app.py
 foreman start
 ```
 
-* Login to admin page http://<HOST>:<PORT>/admin using default user(admin/password) and create necessary enum values according to page [[Enum Values needed for the system to run correctly]]
+* Login to admin page http://<HOST>:<PORT>/admin using default user(admin/password) and create necessary enum values according to page [[System Init Enum Values]]
