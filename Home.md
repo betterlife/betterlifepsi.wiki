@@ -6,4 +6,4 @@ Welcome to the flask-erp wiki!
 
 [[Deployment FAQ]]
 
-[[Enum Values needed for the system to run correctly]]
+[[System Init Enum Values]]
