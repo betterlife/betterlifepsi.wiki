@@ -7,3 +7,8 @@ heroku run python manage.py db upgrade --app betterlife-flask-dev
 ```
 heroku logs --app betterlife-flask-dev
 ```
+
+* How to run sql on heroku?
+```
+heroku pg:psql --app betterlife-flask-dev
+```
