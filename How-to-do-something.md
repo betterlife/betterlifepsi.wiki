@@ -1,0 +1,2 @@
+- Redirect flask log to stream?
+- Set time out for heroku worker?
