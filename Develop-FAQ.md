@@ -1,3 +1,13 @@
+* How to add values to a table and let it get correct primary key?
+```
+# Get current available minimal primary key   
+res = op.get_bind().execute('SELECT max(id)+1 FROM enum_values')
+results = res.fetchall()
+cm = 29
+for r in results:
+    cm = r[0]
+```
+
 * How to add a not nullable column to DB schema using alembic?
 ```
 # Add the column and set nullable to True
