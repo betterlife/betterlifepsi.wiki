@@ -1,3 +1,12 @@
+* How to define date picker in UI with no time in flask-admin?
+```
+# Define 
+    birthday = Column(Date, nullable=True)
+# Rather than 
+    join_date = Column(DateTime, nullable=False)
+# in the SQLAlchemy model.
+```
+
 * How to add values to a table and let it get correct primary key?
 ```
 # Get current available minimal primary key   
