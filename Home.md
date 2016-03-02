@@ -1,4 +1,4 @@
-Welcome to the flask-erp wiki!
+Welcome to the Flask-PSI wiki!
 
 [[Installation]]
 
@@ -7,3 +7,5 @@ Welcome to the flask-erp wiki!
 [[Deployment FAQ]]
 
 [[System Init Enum Values]]
+
+[[Useful clean up SQLs]]
