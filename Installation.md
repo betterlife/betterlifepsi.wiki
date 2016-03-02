@@ -30,9 +30,9 @@ python manage.py db upgrade
 
 ```
 # Raw python
-python app.py
+python start.py
 # Using heroku foreman 
-foreman start
+heroku local
 ```
 
-* Login to admin page http://<HOST>:<PORT>/admin using default user(admin/password) and create necessary enum values according to page [[System Init Enum Values]]
+* Login to admin page http://<HOST>:<PORT>/admin using default user(support<i></i>@betterlife.io/password) and create necessary enum values according to page [[System Init Enum Values]]
