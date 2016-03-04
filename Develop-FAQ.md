@@ -1,3 +1,26 @@
+* What's the priority of babel settings?
+
+```
+# Highest, per user setting can be done by this method
+    @babel.localeselector
+    def get_locale():
+        """
+        Put your logic here. Application can store locale in
+        user profile, cookie, session, etc.
+        This is the setting actually take effective
+        """
+        return 'zh_CN' if current_app.config['DEBUG'] else request.accept_languages.best_match(['zh_CN', 'en_US'])
+
+# Default setting per initialisation of babel
+def init_babel(flask_app):
+    from flask_babelex import Babel
+    # return Babel(default_locale='zh_Hans_CN', app=flask_app)
+
+# Default setting per flask instance
+BABEL_DEFAULT_LOCALE = 'en_US'
+BABEL_DEFAULT_TIMEZONE = 'CST'
+```
+
 * How to define date picker in UI with no time in flask-admin?
 ```
 # Define 
