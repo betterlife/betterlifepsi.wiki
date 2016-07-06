@@ -1,4 +1,4 @@
-Welcome to the Flask-PSI wiki!
+Welcome to the Betterlife-PSI wiki!
 
 [[Installation]]
 
