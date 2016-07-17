@@ -10,4 +10,4 @@ Welcome to the Betterlife-PSI wiki!
 
 [[Useful clean up SQLs]]
 
-[[Multiple image upload component usage]]
+[[Multiple image upload component]]
