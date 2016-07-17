@@ -258,3 +258,11 @@ Use __request.form.get('gender')__ rather than __request.form['gender']__ to get
 ```
 {% if variable is defined %}
 ```
+
+* How to edit multiple lines in emacs?
+
+1. Find the content to be edit via find.
+2. Use the follow shortcut to edit multiple occurs.
+```
+C-x r t
+```
