@@ -43,7 +43,7 @@ Footnote:
 ```
 #images-preview-panel img  /* Width and height of the thumbnail image for preview */
 #images-preview-panel div  /* Preview panel for one image */
-#images-preview-panel div span[id^=delete-] /* The delete icon in the top right corner of thumbnail */
+#images-preview-panel div span[id^=delete-] /* Delete icon in the top right corner of thumbnail */
 #images-field-panel /* outermost container of the component */
 #upload_text_trigger  /* Upload link button */
 ```
