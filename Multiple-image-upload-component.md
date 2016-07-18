@@ -1,9 +1,11 @@
 - Files of the component
   - UI Related
-    - app/views/components/image_field.py Field and Input definition of the component
-    - app/templates/components/image_field.html Template of the component
+    - app/views/components/image_field.py Field and Input definition, formatter of the component
+    - app/templates/components/images_field.html Template of the editable component
+    - app/templates/components/images_display.html Template of the readonly component
     - app/static/js/image_upload.js Javascript to do all the UI thumbnail preview etc.
-    - app/static/style.css CSS definition.
+    - app/static/css/style.css CSS definition.
+    - app/static/lightbox2 lightbox2 library to display all images as a gallery in UI
 
   - Models
     - app/models/image.py Image model, contains URL/id and alt text of the field.
@@ -21,6 +23,13 @@ Usage:
 - Define two fields in the model
   1. images --> The field actually holds the link.
   2. hybrid field called images_placeholder --> The field to be used in UI and form as a placeholder for the image field.
+
+- Setup formatter of the field as below
+```
+column_formatters = {
+    'images_placeholder': images_formatter,
+}
+```
 
 - Add the field images_placeholder to the object admin page via
 ```
