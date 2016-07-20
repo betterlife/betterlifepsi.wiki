@@ -18,6 +18,11 @@ User cases
   - See purchase price of all the products
   - See supplier field and any related information of the products.
   - See inventory related data of the product
+
+- "加盟采购单" 
+  - Can be deleted when it's not sent out.
+  - Can be edit by system admin when it's sent out, but not marked as shipped.
+
 - When user in a franchisee created a "加盟采购单", the supplier will be lock to it's parent organisation, and all the product will be available for select when adding lines.
   - User will not be able to see the purchase price of the product.
   - User will be able to see the "加盟商拿货价" of the product.
