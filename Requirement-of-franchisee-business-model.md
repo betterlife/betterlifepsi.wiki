@@ -36,9 +36,9 @@ User cases
 
 - Report related requirements
  - Parent organisation should be able to see the operation details of the franchisee, include 
-  - Monthly Profit
-  - Inventory detail
-  - Best sell product 
+   - Monthly Profit
+   - Inventory detail
+   - Best sell product 
 
 - Franchisee should also be able to see it's own operation details 
   - Monthly Profit
