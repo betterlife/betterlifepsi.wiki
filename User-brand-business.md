@@ -1,0 +1,33 @@
+Brain Storming
+
+- Branch send purchase order to it's super organisation
+- It's super organisation create new kind of sales order based on the purchase order from branch.
+- Branch and super organisation should be able to share product master except purchase price.
+- Super organisation should be able to convert the order from branch to a purchase order to actual supplier directly.
+- Super organisation should be able to process the order from branch and set it's status to sent out etc.
+
+User cases
+
+- System admin should be able to create another type of sub organisation and mark it as a dedicate type: franchisee
+- User under this franchisee should be able to see product and product category master data with the parent organisation
+- User under this franchisee should not be able to 
+  - See purchase price of all the products
+  - See supplier field and any related information of the products.
+  - See inventory related data of the product
+- When user in a franchisee created a "加盟采购单", the supplier will be lock to it's parent organisation, and all the product will be available for select when adding lines.
+  - User will not be able to see the purchase price of the product.
+  - User will be able to see the "加盟商拿货价" of the product.
+  - User will be able to see the total amount calculated based on the "加盟商拿货价"
+  - User will be able to submit the "加盟采购单", 
+- One role in the parent organisation("加盟店品项管理员") will receive the "加盟采购单" via sms / email.
+- The "加盟店品项管理员" will be able to set status of the "加盟采购单" to "Received/已接受", at that time:
+  - The creator of the "加盟采购单" in the franchisee will receive a sms / email at that time. 
+  - System will calculate the "Locked inventory" based on this order.
+
+- The "加盟店品项管理员" will be able to set status of the "加盟采购单" to "已发货", at that time:
+  - The creator of the "加盟采购单" in the franchisee will receive a sms / email at that time.
+  - System will create corresponding "Inventory transaction" record in DB and all the inventory need to be reduced from parent organisation's available inventory, and add up to franchisee's "in transit inventory"
+
+- The creator of the "加盟采购单" in the franchisee can mark the order as "received" and at that time
+  - "加盟店品项管理员" of it's parent organisation will receive an SMS/email regarding that.
+  - "In transit inventory" related to this "加盟采购单" will be changed to "available quantity" for this sub organisation.
