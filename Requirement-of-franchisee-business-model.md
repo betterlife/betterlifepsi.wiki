@@ -70,8 +70,37 @@ Model changes
        - Price
        - Total amount
 
-UI Changes 
+UI Changes and new operations
+  - List/Create/Edit "加盟采购单" page for franchisee organisation.
+  - Mark "加盟采购单" as "received" operation on the "加盟采购单" list or view detail page.
+  - Mark "加盟采购单" as "delivered" operation on the "加盟采购单" list or view detail page.
+  - Receive 加盟采购单 operation page for franchisee organisation.
+  - Report page for parent organisation and franchisee organisation.
 
-Security control 
+Seed data change:
+  - Organisation type
+    - Direct Selling Store (直营店)
+    - Franchise Store (加盟店)
+  - "加盟采购单" status list
+    - Created
+    - Sent out
+    - Order Received
+    - Shipped
+    - Partically goods received
+    - Goods All Received
+  - Role for "加盟采购单" 
+    - Create 
+    - View
+    - Delete
+    - View detail
+  - Role for "加盟店品项管理员"
 
-Message 
+Messages
+
+- One role in the parent organisation("加盟店品项管理员") will receive the "加盟采购单" via sms / email.
+- The "加盟店品项管理员" will be able to set status of the "加盟采购单" to "Received/已接受", at that time:
+  - The creator of the "加盟采购单" in the franchisee will receive a sms / email at that time. 
+- The "加盟店品项管理员" will be able to set status of the "加盟采购单" to "已发货", at that time:
+  - The creator of the "加盟采购单" in the franchisee will receive a sms / email at that time.
+- The creator of the "加盟采购单" in the franchisee can mark the order as "received" and at that time
+  - "加盟店品项管理员" of it's parent organisation will receive an SMS/email regarding that.
