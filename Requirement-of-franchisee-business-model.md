@@ -24,7 +24,9 @@ User cases
   - The creator of the "加盟采购单" in the franchisee will receive a sms / email at that time. 
   - System will calculate the "Locked inventory" based on this order.
 
-- The "加盟店品项管理员" should be able to create one or more purchase order based on this "加盟采购单", the purchase order will be split by supplier, and which item/how many quantity will be included in the purchase order could be changed when creating the purchase order.
+- The "加盟店品项管理员" should be able to create one or more purchase order based on this "加盟采购单", 
+  - The created purchase order will be split by supplier, 
+  - Which item/how many quantity will be included in the purchase order could be changed at creation time.
 
 - The "加盟店品项管理员" will be able to set status of the "加盟采购单" to "已发货", at that time:
   - The creator of the "加盟采购单" in the franchisee will receive a sms / email at that time.
