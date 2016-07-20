@@ -43,8 +43,8 @@ User cases
     - Inventory detail
     - Best sell product 
 
-- Franchisee should also be able to see it's own operation details 
-  - Monthly Profit
-  - Inventory detail
-  - Best sell product 
-  - Give advice on inventory details and recommendation.
+  - Franchisee should also be able to see it's own operation details 
+    - Monthly Profit
+    - Inventory detail
+    - Best sell product 
+    - Give advice on inventory details and recommendation.
