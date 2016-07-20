@@ -6,6 +6,10 @@ Brain Storming
 - Super organisation should be able to convert the order from branch to a purchase order to actual supplier directly.
 - Super organisation should be able to process the order from branch and set it's status to sent out etc.
 
+Roles
+- Purchase order manager for franchisee
+- "加盟店品项管理员" for parent organisation
+
 User cases
 
 - System admin should be able to create another type of sub organisation and mark it as a dedicate type: franchisee
@@ -48,3 +52,26 @@ User cases
     - Inventory detail
     - Best sell product 
     - Give advice on inventory details and recommendation.
+
+Model changes
+  - Add a new field called ""加盟商拿货价" in product.
+  - Add a new field called "organisation type" in organisation, which is a enum type and the value could be 
+    - Direct Selling Store (直营店)
+    - Franchise Store (加盟店)
+  - Add a new type of order called "加盟采购单" which contains the follow fields
+    - ID (Primary key)
+    - Description
+    - Create date 
+    - Total amount
+    - Target Organisation(Hide in UI)
+    - Lines
+       - Product
+       - Quantity
+       - Price
+       - Total amount
+
+UI Changes 
+
+Security control 
+
+Message 
