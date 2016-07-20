@@ -31,3 +31,15 @@ User cases
 - The creator of the "加盟采购单" in the franchisee can mark the order as "received" and at that time
   - "加盟店品项管理员" of it's parent organisation will receive an SMS/email regarding that.
   - "In transit inventory" related to this "加盟采购单" will be changed to "available quantity" for this sub organisation.
+
+- Report related requirements
+ - Parent organisation should be able to see the operation details of the franchisee, include 
+  - Monthly Profit
+  - Inventory detail
+  - Best sell product 
+
+- Franchisee should also be able to see it's own operation details 
+  - Monthly Profit
+  - Inventory detail
+  - Best sell product 
+  - Give advice on inventory details and recommendation.
