@@ -34,6 +34,7 @@ User cases
 
 - The creator of the "加盟采购单" in the franchisee can mark the order as "received" and at that time
   - "加盟店品项管理员" of it's parent organisation will receive an SMS/email regarding that.
+  - Creator will be able to set received qty for each item in the order.
   - "In transit inventory" related to this "加盟采购单" will be changed to "available quantity" for this sub organisation.
 
 - Report related requirements
