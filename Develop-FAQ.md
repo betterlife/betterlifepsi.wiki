@@ -1,3 +1,12 @@
+* How to delete a field from edit_form or create_form in flask_admin?
+```
+def create_form(self, obj=None):
+    form = super(ModelView, self).create_form(obj)
+    if not is_super_admin(): # Delete a field from UI.
+        delattr(form, "organization") #--> Key point is delattr method invoke.
+    return form
+```
+
 * What's the priority of babel settings?
 
 ```
