@@ -1,0 +1,15 @@
+- Start the application
+    - Be sure to startup postgresql, then set up the follow environment variables firstly:
+        - Required environment variables
+          - DATABASE_URL
+          - SECRET_KEY
+          - SECURITY_PASSWORD_SALT
+        - Necessary for some feature
+          - SENTRY_DSN if want sentry to be enable
+          - CLOUDINARY_URL if want cloudinary to be enable
+
+    - For development, run **python wsgi.py**, and then open it on __[http://localhost:5000](http://localhost:5000)__
+    - If you run it via **heroku local**, please open it on __[http://localhost:8000](http://localhost:8000)__
+    - Default admin username/password is __support<i></i>@betterlife.io / password__
+- Test the application
+    - Run **python manage.py test** to test the application
