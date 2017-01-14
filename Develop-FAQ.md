@@ -1,3 +1,24 @@
+* How to join to table which has multiple foreign key to current table?
+```
+# For example if we would like to query for PurchaseOrder via EnumValue
+# But there are more than one foreign key from Purchase Order to EnumValue
+# Such as: status and type
+# If there's only one reference, we could use .join(EnumValue)
+# But if there's multiple foreign key, we need to use
+# .join(PurchaseOrder.status)
+status_id = Column(Integer, ForeignKey('enum_values.id'), nullable=False)
+status = relationship('EnumValues', foreign_keys=[status_id])
+
+type_id = Column(Integer, ForeignKey('enum_values.id'), nullable=False)
+type = relationship('EnumValues', foreign_keys=[type_id])
+
+@staticmethod
+def status_filter(status_codes):
+    from app.models.enum_values import EnumValues
+    return db.session.query(PurchaseOrder) \
+        .join(PurchaseOrder.status).filter(EnumValues.code.in_(status_codes))
+```
+
 * How to delete a field from edit_form or create_form in flask_admin?
 ```
 def create_form(self, obj=None):
