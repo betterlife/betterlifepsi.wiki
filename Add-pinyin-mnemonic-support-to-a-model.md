@@ -1,3 +1,5 @@
+如果希望在单据或者数据列表页面，可以用拼音首字母来搜索供应商、产品、客户等，可以使用下面的方法，增加这个功能。
+
 * Add field mnemonic to the model with type string as below
 ```
 mnemonic = Column(String(64), unique=False, nullable=True)
